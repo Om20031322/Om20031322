@@ -6,7 +6,7 @@ I'm a Master's in Information Technology student at Arizona State University, fo
 
 🌐 **Portfolio:** [om20031322.github.io/portfolio](https://om20031322.github.io/portfolio/)  
 💼 **LinkedIn:** [linkedin.com/in/omshah272003](https://www.linkedin.com/in/omshah272003/)  
-📧 **Email:** omjshah27052003@gmail.com  
+📧 **Email:** om.s@itjobinbox.com  
 
 ---
 
@@ -67,4 +67,4 @@ Networking simulation dashboard showing captive portal flow, authentication beha
 
 🌐 Portfolio: [om20031322.github.io/portfolio](https://om20031322.github.io/portfolio/)  
 💼 LinkedIn: [linkedin.com/in/omshah272003](https://www.linkedin.com/in/omshah272003/)  
-📧 Email: omjshah27052003@gmail.com
+📧 Email: om.s@itjobinbox.com
